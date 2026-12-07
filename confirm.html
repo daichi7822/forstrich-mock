@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>four strich</title>
+  <link rel="icon" href="./img/logo1.png">
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
+  <!-- css -->
+  <link rel="stylesheet" href="./css/confirm.css">
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+    <img src="./img/logo1.png" alt="">
+<h1>確認画面</h1>
+<div>
+	<form action="#" method="post" onsubmit="return false;">
+            <input type="hidden" name="name" value="">
+            <input type="hidden" name="furigana" value="">
+            <input type="hidden" name="email" value="">
+            <input type="hidden" name="tel" value="">
+            <input type="hidden" name="sex" value="">
+            <input type="hidden" name="item" value="">
+            <input type="hidden" name="content" value="">
+            <dl>
+                <div class="item">
+                    <dt>お名前</dt>
+                    <dd></dd>
+                </div>
+                <div class="item">
+                    <dt>ふりがな</dt>
+                    <dd></dd>
+                </div>
+                <div class="item">
+                    <dt>メールアドレス</dt>
+                    <dd></dd>
+                </div>
+                <div class="item">
+                    <dt>電話番号</dt>
+                    <dd></dd>
+                </div>
+                <div class="item last-item">
+                    <dt>お問い合わせ内容</dt>
+                    <dd></dd>
+                </div>
+            </dl>
+		<input type="button" value="内容を修正する" onclick="history.back(-1)">
+		<button type="submit" name="submit">送信する</button>
+	</form>
+</div>
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>
+</html>

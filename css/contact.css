@@ -1,0 +1,163 @@
+body {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+img {
+  width: 40px;
+  margin-left: 25px;
+}
+
+h1, p {
+  text-align: center;
+}
+
+h1 {
+  font-size: 20px;
+}
+
+p, label, input, textarea, .error, button {
+  font-size: 10px;
+}
+
+input, textarea {
+  border-width: 0 0 1px 0;
+  opacity: 0.5;
+  margin-left: 20px;
+  width: 170px;
+}
+
+input:focus-visible, textarea:focus-visible {
+  outline: 0;
+  border-bottom: solid 2px blue;
+}
+
+.item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.item:nth-child(1) {
+  margin-top: 30px;
+}
+
+label {
+  width: 100px;
+  text-align: right;
+}
+
+input {
+  height: 15px;
+  color: #000;
+}
+
+button {
+  border-radius: 5px;
+  width: 40px;
+  border: 1px solid;
+  color: #fff;
+  background-color: #0996CE;
+  margin: 30px auto;
+  display: block;
+}
+
+.error {
+  position: absolute;
+  top: 20px;
+  left: 120px;
+  color: red;
+}
+
+@media screen and (min-width: 600px) {
+  body {
+    max-width: 600px;
+  }
+  img {
+    width: 80px;
+    margin-right: 40px;
+  }
+  h1 {
+    font-size: 30px;
+  }
+  p, label, input, textarea, .error, button {
+    font-size: 15px;
+  }
+  input, textarea {
+    border-width: 0 0 2px 0;
+    margin-left: 30px;
+    width: 350px;
+  }
+  input:focus-visible, textarea:focus-visible {
+    border-bottom: solid 3px blue;
+  }
+  .item {
+    margin-bottom: 60px;
+  }
+  .item:nth-child(1) {
+    margin-top: 80px;
+  }
+  label {
+    width: 150px;
+  }
+  input {
+    height: 30px;
+  }
+  button {
+    border-radius: 5px;
+    width: 60px;
+    margin: 30px auto;
+  }
+  .error {
+    top: 30px;
+    left: 180px;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  body {
+    max-width: 1000px;
+  }
+  img {
+    width: 120px;
+    margin-right: 100px;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  p, label, input, textarea, .error, button {
+    font-size: 20px;
+  }
+  input, textarea {
+    border-width: 0 0 2px 0;
+    margin-left: 70px;
+    width: 600px;
+  }
+  input:focus-visible, textarea:focus-visible {
+    border-bottom: solid 3px blue;
+  }
+  .item {
+    margin-bottom: 130px;
+  }
+  .item:nth-child(1) {
+    margin-top: 100px;
+  }
+  label {
+    width: 200px;
+  }
+  input {
+    height: 30px;
+  }
+  button {
+    border-radius: 5px;
+    width: 80px;
+    margin: 30px auto;
+  }
+  .error {
+    top: 30px;
+    left: 270px;
+  }
+}
+/*# sourceMappingURL=contact.css.map */
